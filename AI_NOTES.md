@@ -1,0 +1,6 @@
+# AI Usage Notes (`AI_NOTES.md`)
+
+- **Tools used:** Antigravity (Gemini) was used to audit edge cases in `registrations.csv`, design the two-stage constraint-aware allocator (hotel assignment + exact interval graph coloring), implement the `roomblock` Python package and `unittest` suite, and draft documentation.
+- **Where AI output was wrong/incomplete and how it was caught:**
+  1. **Naive duplicate & test-row assumptions:** An initial email-only deduplication missed 6 attendees who re-submitted with a personal Gmail while keeping the same name and phone, and a naive `"test"` substring check would have flagged `Priya Testani` (`KTS-1148`). Auditing all duplicate 10-digit phone numbers and suspicious tokens directly against the 341 raw rows caught both issues before implementing `cleaning.py`.
+  2. **Stale loop state & O(N^2) slowdown in local search:** In the first version of the 2-swap pass in `roomblock/allocator.py`, `h1 = assignment[u1.unit_id]` was read once outside the inner `u2` loop (meaning `h1` became stale after a successful swap with `u2`) and `_cohesion_score` recomputed company counts over all 237 units on every candidate swap (~13s runtime). Inspecting the loop and timing `solve.py` caught both bugs; updating `h1 = h2` on swap and maintaining incremental `comp_hotel_counts` fixed correctness and reduced full CLI + test runtime to ~2.6s.

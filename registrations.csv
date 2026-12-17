@@ -1,0 +1,342 @@
+reg_id,submitted_at,full_name,email,phone,company,ticket_type,accommodation_needed,check_in,check_out,roommate_request,accessibility_needs,notes,status
+KTS-1001,2026-11-02 13:22,Priya George,priya.george@swiggy.com,+919495983456,Bundl Technologies (Swiggy),DELEGATE,Yes,05/02/2027,07/02/2027,,"Limited mobility, need step-free access",,Confirmed
+KTS-1002,2026-11-02 14:19,Zoya Ansari,zoya.ansari@infosys.com,+91 99117 27318,INFOSYS,Delegate,N,4 February,05/02/2027,,Jain food,,Confirmed
+KTS-1003,2026-11-02 18:00,Zoya Pillai,zoya.pillai@phonepe.com,09800964163,Phonepe,Delegate,Yes,4th Feb,07/02/2027,,Jain food,,Confirmed
+KTS-1004,2026-11-02 22:10,Vidya Banerjee,vbanerjee14@thoughtworks.com,9750394975,Thoughtworks India,DELEGATE,N,,,,,,Confirmed
+KTS-1005,2026-11-03 01:49,Nikhil Reddy,nreddy39@razorpay.com,+919717707144,Razorpay,delegate,TRUE,04/02/2027,07/02/2027,Vikram S,,,Confirmed
+KTS-1006,2026-11-03 04:57,Samir Qureshi,squreshi23@tidepool.com,+91 95754 30514,Tidepool Software,DELEGATE,Yes,2027-02-03,2027-02-06,,nil,,Confirmed
+KTS-1007,2026-11-03 07:26,Lata Malhotra,lata.malhotra@juspay.com,92649-80275,Juspay,Delegate (Early bird),Yes,2027-02-04,7 February,,None,,Confirmed
+KTS-1008,2026-11-03 11:15,Sachin Reddy,sachin.reddy@gmail.com,9275136692,Student - BITS Goa,Sponsor,not needed,,,,,,Confirmed
+KTS-1009,2026-11-03 14:06,Suresh Arora,sarora15@razorpay.com,97501-75873,Razorpay Software Pvt Ltd,Sponsor Staff,Y,04/02/2027,05/02/2027,,None,,Confirmed
+KTS-1010,2026-11-03 16:48,Rhea Bose,rhea.bose@gmail.com,+91 92266 52638,atlassian,Delegate,Yes,Feb 4,2027-02-07,Kriti Chopra,None,,Confirmed
+KTS-1011,2026-11-03 17:25,Tanvi Patel,tpatel66@groww.com,92932-30040,groww,Delegate,TRUE,04-02-2027,Feb 7,,N/A,,Confirmed
+KTS-1012,2026-11-03 19:57,Isha Menon,imenon97@razorpay.com,+91 95024 55909,Razorpay,Delegate,Yes please,5 February,2027-02-07,,-,,Confirmed
+KTS-1013,2026-11-03 23:21,Amit Chatterjee,achatterjee22@meesho.com,09592594428,Meesho,DELEGATE,Yes,04/02/2027,07/02/2027,,,,Confirmed
+KTS-1014,2026-11-04 00:45,Imran Agarwal,imran.agarwal@ola.com,+919230423927,Ola,Delegate (Early bird),Yes please,2027-02-04,2027-02-07,,NA,,Confirmed
+KTS-1015,2026-11-04 04:32,Lakshmi Das,lakshmi.das@meesho.com,90262-80117,meesho,Delegate,Y,5th Feb,7 Feb 2027,,,,Confirmed
+KTS-1016,2026-11-04 05:23,Pallavi Malhotra,pallavi.malhotra@atlassian.com,9586665429,atlassian,Delegate,Y,2027-02-03,06/02/2027,,,,Confirmed
+KTS-1017,2026-11-04 09:09,Siddharth Fernandes,siddharth.fernandes@postman.com,09965026413,Postman Inc,delegate,Yes,3 February,07/02/2027,,,,Confirmed
+KTS-1018,2026-11-04 09:35,Tanvi Mehta,tanvi.mehta@ola.com,9117183091,OLA,Delegate (Early bird),Yes,2027-02-04,2027-02-07,,N/A,,Confirmed
+KTS-1019,2026-11-04 12:29,Pranav Malhotra,pranav.malhotra@infosys.com,09558429782,Infosys Limited,delegate,yes,05/02/2027,7 February,,,,Confirmed
+KTS-1020,2026-11-04 17:12,Isha Thomas,isha.thomas@zoho.com,+919720395219,ZOHO,Delegate (Early bird),yes,2027-02-05,6th Feb,,Nut allergy,,Confirmed
+KTS-1021,2026-11-04 19:22,Sanjay Chopra,sanjay.chopra@juspay.com,09912147626,Juspay,delegate,Yes please,04/02/2027,07/02/2027,,Nut allergy,,Confirmed
+KTS-1022,2026-11-04 20:06,asdf,asdf@asdf.com,9876543210,asdf,Delegate,Yes,2027-02-04,2027-02-07,,,,Confirmed
+KTS-1023,2026-11-04 23:11,Demo Attendee,qa+demo@konkansummit.in,9000000000,Konkan Summit,Delegate,Yes,2027-02-04,2027-02-07,,,,Confirmed
+KTS-1024,2026-11-05 00:46,Swati Menon,swati.menon@zoho.com,+91 96844 83987,Zoho Corp,DELEGATE,Yes please,04-02-2027,07-02-2027,,None,,Confirmed
+KTS-1025,2026-11-05 03:48,Pallavi Pereira,ppereira70@northstar.com,92645-35617,Northstar Analytics,delegate,Yes,2027-02-04,07-02-2027,,no,,Confirmed
+KTS-1026,2026-11-05 07:18,Isha Gill,isha.gill@infosys.com,+919806389739,Infosys,Panel Speaker,TRUE,4th Feb,7th Feb,,,,Confirmed
+KTS-1027,2026-11-05 12:05,Gita Naik,gnaik48@thoughtworks.com,9662026364,Thoughtworks,delegate,TRUE,2027-02-04,7 Feb 2027,Yash Q,Jain food,,Confirmed
+KTS-1028,2026-11-05 14:37,Omkar Patel,omkar.patel@juspay.com,+91 94709 63775,Juspay,SPEAKER,Y,4 February,07/02/2027,,None,,Confirmed
+KTS-1029,2026-11-05 17:08,Shreya Saxena,ssaxena58@northstar.com,+91 90008 31248,Northstar Analytics,Delegate,TRUE,3rd Feb,7 February,,,"Won't be able to attend, please cancel",Confirmed
+KTS-1030,2026-11-05 19:55,Arjun Patel,apatel57@outlook.com,9527140593,Independent consultant,Delegate (Early bird),TRUE,2027-02-04,2027-02-07,Varun Nair,N/A,,Confirmed
+KTS-1031,2026-11-05 23:17,Ishaan Saxena,ishaan.saxena@meesho.com,96189-23399,Meesho,speaker,Yes,4th Feb,Feb 7,,nil,,Confirmed
+KTS-1032,2026-11-06 02:49,Tanvi DSouza,tanvi.dsouza@quanta.com,09375633850,Quanta Bits,Delegate,Yes,04-02-2027,2027-02-06,,,,Confirmed
+KTS-1033,2026-11-06 05:49,Pranav Qureshi,pranav.qureshi@northstar.com,9108842747,Northstar Analytics,DELEGATE,Y,03/02/2027,07/02/2027,,N/A,,Confirmed
+KTS-1034,2026-11-06 07:02,Sanjay Arora,sanjay.arora@groww.com,+919579756061,groww,delegate,Y,2027-02-03,2027-02-06,,,,Confirmed
+KTS-1035,2026-11-06 10:58,Kiran Kamat,kkamat38@gmail.com,+91 95468 76573,Goa University,delegate,Yes,2027-02-04,2027-02-05,,Jain food,,Confirmed
+KTS-1036,2026-11-06 12:26,Rohan Patel,rohan.patel@browserstack.com,+919983203114,Browserstack,Sponsor - Gold,Yes,2027-02-04,07/02/2027,,nil,,Confirmed
+KTS-1037,2026-11-06 16:36,Lata Nair,lata.nair@cred.com,9038616530,Dreamplug (CRED),Delegate,Yes please,4th Feb,07/02/2027,,Nut allergy,,Cancelled - refund issued
+KTS-1038,2026-11-06 21:17,Manish Desai,mdesai78@hasura.com,09622297002,hasura,Sponsor - Gold,Yes please,2027-02-04,6 Feb 2027,,Vegetarian,,Confirmed
+KTS-1039,2026-11-07 01:43,Isha Sethi,isha.sethi@gmail.com,9698811385,Freelance,Delegate (Early bird),Yes,4th Feb,07/02/2027,,,"pls cancel my registration, can't make it",Confirmed
+KTS-1040,2026-11-07 05:11,Pooja Bhatia,pbhatia48@persistent.com,+91 94867 74328,Persistent Systems Ltd,Delegate,Yes,03/02/2027,6 February,,,,Confirmed
+KTS-1041,2026-11-07 06:26,Priya Mehta,priya.mehta@gmail.com,+91 94622 36824,Goa University,Delegate (Early bird),TRUE,2027-02-05,6th Feb,,,,Confirmed
+KTS-1042,2026-11-07 08:46,Neha Sharma,nsharma91@hasura.com,+91 94718 60919,Hasura,Delegate,Y,03/02/2027,6 February,,Nut allergy,,Confirmed
+KTS-1043,2026-11-07 13:03,Rhea Shetty,rhea.shetty@zerodha.com,95155-34632,Zerodha Broking,Delegate,Yes,2027-02-04,7 February,NIKHIL.PILLAI@ZERODHA.COM,Vegetarian,,Confirmed
+KTS-1044,2026-11-07 14:02,Rajesh Bhat,rajesh.bhat@freshworks.com,9434387962,Freshworks Inc.,Delegate,TRUE,04/02/2027,07/02/2027,,,,Confirmed
+KTS-1045,2026-11-07 18:46,Fatima Mishra,fatima.mishra@swiggy.com,9109079310,Swiggy,Delegate,yes,2027-02-04,7 Feb 2027,bbanerjee49@swiggy.com,Vegetarian,,Confirmed
+KTS-1046,2026-11-07 23:20,Nandini Singh,nandini.singh@browserstack.com,9171682930,BrowserStack,delegate,Yes,05/02/2027,07/02/2027,divya.pillai@brightlane.com,,,Confirmed
+KTS-1047,2026-11-08 03:12,Vikram Sethi,vikram.sethi@outlook.com,+91 97274 08275,Independent consultant,DELEGATE,Yes,05/02/2027,07/02/2027,pranav.deshpande@outlook.com,NA,,Confirmed
+KTS-1048,2026-11-08 06:40,Pooja Kulkarni,pooja.kulkarni@atlassian.com,+91 91730 49634,Atlassian,Delegate (Early bird),Yes,2027-02-04,7 Feb 2027,,-,,Confirmed
+KTS-1049,2026-11-08 10:58,Sneha Mishra,sneha.mishra@thoughtworks.com,+91 93231 37035,Thoughtworks,sponsor,Yes,4th Feb,5 February,ayesha.thomas@thoughtworks.com,nil,,Confirmed
+KTS-1050,2026-11-08 11:27,Tanvi Saxena,tanvi.saxena@juspay.com,94993-48672,Juspay,Delegate,Yes,05-02-2027,06-02-2027,,,,Confirmed
+KTS-1051,2026-11-08 15:52,Vidya Shetty,vidya.shetty@northstar.com,09119335845,Northstar Analytics,delegate,Yes,2027-02-04,2027-02-05,AKASH.MEHTA@GROWW.COM,Nut allergy,,Confirmed
+KTS-1052,2026-11-08 18:23,Jatin Ansari,jatin.ansari@meesho.com,+91 99388 55931,Meesho,DELEGATE,yes,04/02/2027,07/02/2027,,,,Confirmed
+KTS-1053,2026-11-08 19:18,Ishaan Patel,ishaan.patel@atlassian.com,09316926585,Atlassian,Delegate,Yes,3 Feb 2027,07-02-2027,,,,Confirmed
+KTS-1054,2026-11-09 00:03,Bhavna Banerjee,bbanerjee49@swiggy.com,09009353747,Swiggy,DELEGATE,Yes,2027-02-04,07/02/2027,fatima.mishra@swiggy.com,-,,Confirmed
+KTS-1055,2026-11-09 03:40,Arnav Gupta,arnav.gupta@swiggy.com,91648-36436,swiggy,Delegate,Yes,2027-02-04,5th Feb,Sneha D,Vegetarian,,Confirmed
+KTS-1056,2026-11-09 05:20,Aisha DSouza,adsouza6@swiggy.com,+91 93924 96602,Swiggy,Speaker,Yes please,2027-02-04,2027-02-06,,NA,,Confirmed
+KTS-1057,2026-11-09 09:24,Rahul Verma,rahul.verma@postman.com,92046-29675,Postman Inc,DELEGATE,Yes,04/02/2027,07-02-2027,,Jain food,,Confirmed
+KTS-1058,2026-11-09 13:45,Lata Mathew,lmathew42@ola.com,+91 96884 13147,ANI Technologies (Ola),Sponsor - Gold,Yes please,2027-02-01,2027-02-05,Ayesha Reddy,,,Confirmed
+KTS-1059,2026-11-09 15:20,Sachin Desai,sdesai93@freshworks.com,98161-47769,Freshworks Inc.,Delegate,Yes please,2027-02-04,07/02/2027,,NA,,Confirmed
+KTS-1060,2026-11-09 16:50,Kunal DSouza,kunal.dsouza@gmail.com,09758362653,Self-employed,sponsor,Yes,4 February,5th Feb,,,,Confirmed
+KTS-1061,2026-11-09 18:58,Aditi Pandey,aditi.pandey@hasura.com,+919366804365,hasura,Delegate (Early bird),yes,04-02-2027,Feb 7,,,,Confirmed
+KTS-1062,2026-11-09 22:01,Ramesh Joshi,rjoshi76@infosys.com,9048791497,Infosys Ltd,delegate,Yes please,Feb 6,07-02-2027,,,,Confirmed
+KTS-1063,2026-11-09 22:56,Divya Singh,dsingh75@meesho.com,+91 94600 33905,meesho,DELEGATE,Y,2027-02-04,2027-02-06,,,,Confirmed
+KTS-1064,2026-11-09 23:18,Aruna Verma,averma72@infosys.com,+91 96414 54648,Infosys,DELEGATE,yes,4th Feb,07/02/2027,,Vegetarian,,Confirmed
+KTS-1065,2026-11-10 02:41,Chetan Ghosh,chetan.ghosh@gmail.com,+91 96405 97972,Self-employed,Delegate (Early bird),Y,4th Feb,7 Feb 2027,,Vegetarian,,Confirmed
+KTS-1066,2026-11-10 04:51,Vikram Joshi,vikram.joshi@juspay.com,+91 95236 91211,JusPay,delegate,FALSE,,,,,,Confirmed
+KTS-1067,2026-11-10 08:59,Rahul Singh,rahul.singh@zerodha.com,+91 93716 52170,Zerodha Broking,Delegate (Early bird),Yes,4th Feb,2027-02-07,DNAIK32@ZERODHA.COM,Nut allergy,,Confirmed
+KTS-1068,2026-11-10 09:44,Deepa Rao,deepa.rao@zoho.com,+919597938097,ZOHO,Delegate,Yes,2027-02-06,2027-02-07,,no,,Confirmed
+KTS-1069,2026-11-10 11:26,Naina Bose,nbose57@ola.com,9968286465,ANI Technologies (Ola),Delegate,FALSE,,,,,,Confirmed
+KTS-1070,2026-11-10 13:25,Kriti Chopra,kchopra55@atlassian.com,09688493752,Atlassian,SPEAKER,yes,2027-02-04,07/02/2027,Rhea B,Vegetarian,,Confirmed
+KTS-1071,2026-11-10 15:10,Shreya Menon,smenon95@zoho.com,9777498024,Zoho,Sponsor - Gold,Yes,4th Feb,5th Feb,,Vegetarian,,Confirmed
+KTS-1072,2026-11-10 19:53,Samir Gill,sgill78@codebuddy.com,93056-13160,Codebuddy Labs,Sponsor,Yes,4th Feb,07/02/2027,,-,,Confirmed
+KTS-1073,2026-11-10 21:10,Kabir Bhat,kbhat42@atlassian.com,+919196688988,Atlassian,Delegate,Yes,03-02-2027,2027-02-06,Rohan Sharma,Jain food,,Confirmed
+KTS-1074,2026-11-10 22:48,Ishaan Banerjee,ishaan.banerjee@postman.com,+919148732482,Postman Inc,Delegate (Early bird),Yes please,Feb 4,8 Feb 2027,sgill78@codebuddy.com,,Extending my stay,Confirmed
+KTS-1075,2026-11-10 23:37,Neha Bhat,nbhat37@thoughtworks.com,09783498393,ThoughtWorks,Delegate (Early bird),Yes please,4 February,07-02-2027,Lakshmi Gill,N/A,,Confirmed
+KTS-1076,2026-11-11 03:53,Pooja Qureshi,pqureshi3@infosys.com,9751082883,Infosys,delegate,Yes,2027-02-04,07/02/2027,,,,Confirmed
+KTS-1077,2026-11-11 06:45,Pranav Rao,pranav.rao@juspay.com,+91 95114 59210,JusPay,Delegate,Yes,4th Feb,2027-02-06,,,,Confirmed
+KTS-1078,2026-11-11 11:00,Vikram Sharma,vsharma93@freshworks.com,99066-73518,Freshworks,delegate,Yes,2027-02-04,2027-02-07,NREDDY39@RAZORPAY.COM,None,,Confirmed
+KTS-1079,2026-11-11 14:25,Manish Shetty,manish.shetty@cred.com,+919285142825,Dreamplug (CRED),delegate,Y,2027-02-04,2027-02-06,,,,Confirmed
+KTS-1080,2026-11-11 19:12,Akash Kapoor,akash.kapoor@swiggy.com,9614503308,Bundl Technologies (Swiggy),speaker,TRUE,2027-02-04,2027-02-06,,,,Confirmed
+KTS-1081,2026-11-11 22:51,Sachin Arora,sachin.arora@gmail.com,99197-15914,Goa University,Delegate (Early bird),TRUE,05/02/2027,07-02-2027,,nil,,Confirmed
+KTS-1082,2026-11-12 03:48,Rahul Naik,rahul.naik@juspay.com,9308828614,Juspay,speaker,TRUE,Feb 4,7 Feb 2027,,Vegetarian,,Confirmed
+KTS-1083,2026-11-12 06:55,Mira Menon,mmenon64@cred.com,9261771277,Dreamplug (CRED),delegate,Y,06/02/2027,07/02/2027,,,,Confirmed
+KTS-1084,2026-11-12 10:51,Jatin Gill,jatin.gill@meesho.com,09597511277,meesho,DELEGATE,yes,4 February,2027-02-07,,,,Confirmed
+KTS-1085,2026-11-12 15:20,Anil Bhatia,anil.bhatia@quanta.com,95738-41198,Quanta Bits,Delegate (Early bird),Yes,04/02/2027,6th Feb,,NA,,Confirmed
+KTS-1086,2026-11-12 17:00,Tarun Saxena,tarun.saxena@groww.com,9904363064,groww,Sponsor Staff,Yes please,2027-02-04,2027-02-05,,Nut allergy,,Confirmed
+KTS-1087,2026-11-12 21:29,Aarav Rao,aarav.rao@ola.com,09791120680,Ola,Delegate (Early bird),No - local,,,,NA,,Confirmed
+KTS-1088,2026-11-12 22:47,Gita Thomas,gthomas27@atlassian.com,9227387531,Atlassian,Delegate (Early bird),Yes,2027-02-04,07-02-2027,,,,Confirmed
+KTS-1089,2026-11-13 01:32,Suresh Iyer,siyer65@pixelwise.com,+919005562864,Pixelwise Studio,Panel Speaker,Yes,4 Feb 2027,6 Feb 2027,,NA,,Confirmed
+KTS-1090,2026-11-13 04:09,Tarun Chatterjee,tarun.chatterjee@tcs.com,+919759039153,TCS,delegate,TRUE,4 Feb 2027,2027-02-07,,None,,Confirmed
+KTS-1091,2026-11-13 07:47,Fatima Deshpande,fatima.deshpande@outlook.com,+919763018587,Independent consultant,Speaker (Keynote),TRUE,04-02-2027,7 February,,Nut allergy,,Confirmed
+KTS-1092,2026-11-13 12:36,Mohit Kamat,mkamat82@meesho.com,+919224962524,meesho,Delegate (Early bird),Yes,Feb 3,07-02-2027,,nil,,Confirmed
+KTS-1093,2026-11-13 13:34,Uday Sethi,uday.sethi@persistent.com,09529788632,Persistent Systems,DELEGATE,Yes,04-02-2027,7th Feb,,N/A,,Confirmed
+KTS-1094,2026-11-13 15:29,Harish Arora,harish.arora@atlassian.com,9094034967,Atlassian,delegate,TRUE,2027-02-04,Feb 7,samir.fernandes@brightlane.com,NA,,Confirmed
+KTS-1095,2026-11-13 17:54,Aarav Arora,aarora56@juspay.com,09106923768,JusPay,Delegate (Early bird),Y,Feb 4,Feb 5,,,,Confirmed
+KTS-1096,2026-11-13 18:56,Sara Pillai,sara.pillai@swiggy.com,9980989253,Swiggy,DELEGATE,Yes please,3 February,7 Feb 2027,Jatin Chatterjee,no,,Confirmed
+KTS-1097,2026-11-13 21:31,Sara Patel,sara.patel@cred.com,95611-57854,Cred,DELEGATE,Yes,04-02-2027,2027-02-07,,None,,Confirmed
+KTS-1098,2026-11-13 22:17,Maria Menon,mmenon12@hasura.com,09513333480,hasura,Delegate,Yes,03/02/2027,07/02/2027,,Nut allergy,,Confirmed
+KTS-1099,2026-11-14 01:23,Kriti Deshpande,kdeshpande19@gmail.com,+919673330331,Student - BITS Goa,Student,Yes please,04/02/2027,2027-02-07,,Vegetarian,,Confirmed
+KTS-1100,2026-11-14 05:35,Vidya Mehta,vmehta10@gmail.com,91710-37121,Student - BITS Goa,Sponsor Staff,TRUE,4 February,Feb 7,,N/A,,Confirmed
+KTS-1101,2026-11-14 05:59,Vidya Mishra,vidya.mishra@ola.com,09150386321,ANI Technologies (Ola),delegate,Yes,05/02/2027,2027-02-07,imran.ghosh@zerodha.com,None,,Confirmed
+KTS-1102,2026-11-14 07:51,Ayesha Thomas,ayesha.thomas@thoughtworks.com,9431839219,Thoughtworks India,DELEGATE,yes,2027-02-04,05/02/2027,Sneha M,nil,,Confirmed
+KTS-1103,2026-11-14 11:40,Aarav Saxena,asaxena36@gmail.com,9378799015,Student - BITS Goa,Student,Yes please,04/02/2027,05/02/2027,,no,,Confirmed
+KTS-1104,2026-11-14 12:41,Anjali Verma,anjali.verma@northstar.com,09907329665,Northstar Analytics,speaker,Yes,2027-02-01,7th Feb,,Jain food,Coming a day early,Confirmed
+KTS-1105,2026-11-14 13:17,Sara Pandey,sara.pandey@cred.com,+91 99991 93264,CRED,delegate,yes,2027-02-03,7th Feb,,-,,Confirmed
+KTS-1106,2026-11-14 16:57,Aisha Ansari,aisha.ansari@meesho.com,+919846998162,meesho,DELEGATE,Yes,2027-02-04,07/02/2027,,,,Confirmed
+KTS-1107,2026-11-14 21:42,Sanjay Dutta,sanjay.dutta@browserstack.com,+919676117457,BrowserStack,delegate,Yes,Feb 5,07/02/2027,Nandini Dutta,Vegetarian,,Confirmed
+KTS-1108,2026-11-14 23:44,Pooja Mishra,pooja.mishra@freshworks.com,+91 94555 32694,FreshWorks,Delegate,Yes,2027-02-04,2027-02-05,,Nut allergy,,Confirmed
+KTS-1109,2026-11-15 00:27,Siddharth Desai,siddharth.desai@razorpay.com,+91 98637 91512,Razorpay,DELEGATE,Yes please,3rd Feb,2027-02-07,,,,Confirmed
+KTS-1110,2026-11-15 04:51,Sara Naik,snaik44@thoughtworks.com,09311471891,Thoughtworks India,Delegate (Early bird),No - local,04/02/2027,7th Feb,,nil,,Confirmed
+KTS-1111,2026-11-15 09:22,Registration Test - IGNORE,ops@konkansummit.in,9999999999,Konkan Summit,Delegate,Yes,2027-02-04,2027-02-07,,,,Confirmed
+KTS-1112,2026-11-15 13:49,Harish Sharma,harish.sharma@atlassian.com,+91 91440 76030,atlassian,Delegate,Yes,04/02/2027,06/02/2027,,-,,Confirmed
+KTS-1113,2026-11-15 14:32,Uday Verma,uday.verma@outlook.com,9828070213,Independent consultant,delegate,yes,2027-02-04,7th Feb,aruna chatterjee,,,Confirmed
+KTS-1114,2026-11-15 16:31,Sara Deshpande,sara.deshpande@browserstack.com,+919663769616,Browserstack,Delegate,TRUE,04/02/2027,05/02/2027,,-,,Confirmed
+KTS-1115,2026-11-15 19:39,Meera Mehta,meera.mehta@zerodha.com,+91 94763 79603,Zerodha,Delegate (Early bird),Yes,2027-02-04,Feb 5,ASHARMA95@ZERODHA.COM,NA,,Confirmed
+KTS-1116,2026-11-15 20:09,Ayesha Ghosh,ayesha.ghosh@razorpay.com,9568888751,Razorpay Software Pvt Ltd,Delegate,Yes,Feb 4,05-02-2027,,nil,,Confirmed
+KTS-1117,2026-11-15 21:40,Sneha Pereira,sneha.pereira@postman.com,09276854700,Postman Inc,speaker,Yes,04-02-2027,2027-02-07,,,,Confirmed
+KTS-1118,2026-11-16 00:57,Kriti George,kgeorge33@zoho.com,+919088556028,Zoho Corp,Delegate (Early bird),Y,04/02/2027,7th Feb,,,,Confirmed
+KTS-1119,2026-11-16 05:27,Rahul Malhotra,rmalhotra7@northstar.com,9300330562,Northstar Analytics,Delegate,Yes please,04/02/2027,05/02/2027,,-,,Confirmed
+KTS-1120,2026-11-16 08:58,Kriti Rao,kriti.rao@meesho.com,97385-92644,meesho,Delegate (Early bird),yes,5 Feb 2027,2027-02-06,,,,Confirmed
+KTS-1121,2026-11-16 09:57,Neha Bhatia,nbhatia57@razorpay.com,96644-20627,Razorpay,Delegate (Early bird),Y,2027-02-03,2027-02-07,,,,Confirmed
+KTS-1122,2026-11-16 14:21,Sanjay Bhat,sbhat19@zoho.com,09308634751,Zoho Corp,DELEGATE,Yes please,2027-02-04,2027-02-06,,nil,,Cancelled
+KTS-1123,2026-11-16 15:38,Kunal Bose,kbose96@outlook.com,+919310281673,Independent consultant,delegate,Yes,Feb 4,2027-02-06,Ramesh Naik,,,Confirmed
+KTS-1124,2026-11-16 20:35,Nandini Sethi,nsethi65@groww.com,+919013290463,Groww,Delegate,Y,Feb 5,8 Feb 2027,Pranav Fernandes,,Staying back for the weekend,Confirmed
+KTS-1125,2026-11-16 22:28,Pooja Hegde,pooja.hegde@zoho.com,96340-13691,Zoho,delegate,Y,2027-02-04,2027-02-07,,no,,Confirmed
+KTS-1126,2026-11-17 01:40,Vidya Saxena,vidya.saxena@quanta.com,+91 93146 83531,Quanta Bits,DELEGATE,Y,Feb 4,05/02/2027,,-,,Confirmed
+KTS-1127,2026-11-17 05:04,Suresh Nair,suresh.nair@infosys.com,+919476350161,infosys,Delegate (Early bird),no,,,,,,Confirmed
+KTS-1128,2026-11-17 10:03,Fatima Arora,fatima.arora@cred.com,98259-73641,Cred,Delegate,Yes,04/02/2027,07/02/2027,,NA,,Confirmed
+KTS-1129,2026-11-17 10:59,Samir Fernandes,samir.fernandes@brightlane.com,96774-77080,Brightlane AI,Delegate (Early bird),yes,2027-02-04,7 February,Harish A,Jain food,,Confirmed
+KTS-1130,2026-11-17 13:59,Jatin Chatterjee,jatin.chatterjee@swiggy.com,9372653680,Swiggy,delegate,Yes,05/02/2027,06/02/2027,Sara Pillai,Nut allergy,,Confirmed
+KTS-1131,2026-11-17 15:33,Neha Rao,neha.rao@swiggy.com,+919054717793,swiggy,Delegate (Early bird),Yes,Feb 6,07-02-2027,YDUTTA15@SWIGGY.COM,,,Confirmed
+KTS-1132,2026-11-17 18:29,Divya Malhotra,dmalhotra28@juspay.com,9765834610,Juspay,Delegate,yes,03/02/2027,07-02-2027,,,,Confirmed
+KTS-1133,2026-11-17 22:16,Imran Ghosh,imran.ghosh@zerodha.com,9193784481,Zerodha,DELEGATE,Yes,04/02/2027,05/02/2027,Rhea B,None,,Confirmed
+KTS-1134,2026-11-18 01:51,Swati Naik,snaik22@browserstack.com,9254115936,BrowserStack,DELEGATE,Yes,04/02/2027,7th Feb,Rohan,None,,Confirmed
+KTS-1135,2026-11-18 06:09,Tara Banerjee,tara.banerjee@atlassian.com,+91 95349 52979,Atlassian,Delegate,Y,4 February,07-02-2027,,,,Confirmed
+KTS-1136,2026-11-18 10:25,Tara Sethi,tara.sethi@phonepe.com,9945147483,PhonePe Pvt Ltd,Delegate,yes,2027-02-06,7th Feb,,no,,Confirmed
+KTS-1137,2026-11-18 11:39,Ramesh Naik,ramesh.naik@outlook.com,+919044168677,Independent consultant,delegate,Yes,04/02/2027,06/02/2027,KBOSE96@OUTLOOK.COM,,,Confirmed
+KTS-1138,2026-11-18 14:14,Yash Das,ydas55@gmail.com,9417968092,Goa University,Delegate,yes,Feb 5,07/02/2027,,,,Confirmed
+KTS-1139,2026-11-18 17:44,Priya Gupta,priya.gupta@zoho.com,98489-43352,Zoho Corp,Delegate,Yes please,04/02/2027,5th Feb,,-,,Confirmed
+KTS-1140,2026-11-18 19:54,Yash Iyer,yiyer71@cred.com,+91 98348 18006,Cred,Delegate,Yes please,2027-02-04,5 Feb 2027,,"Crutches (fractured ankle), cannot do stairs",,Confirmed
+KTS-1141,2026-11-18 21:08,Akash Mehta,akash.mehta@groww.com,90828-07364,Groww,Delegate,Yes please,2027-02-04,5 February,Vidya S,-,,Confirmed
+KTS-1142,2026-11-18 22:07,Ishaan Nair,inair31@brightlane.com,97289-86604,Brightlane AI,Delegate (Early bird),yes,2027-02-04,07/02/2027,,,,Confirmed
+KTS-1143,2026-11-18 23:37,Akash Shah,akash.shah@ola.com,+91 92642 94176,ANI Technologies (Ola),sponsor,yes,2027-02-04,05/02/2027,,None,,Confirmed
+KTS-1144,2026-11-19 03:24,Aisha Iyer,aisha.iyer@freshworks.com,+919904297508,Freshworks,Delegate (Early bird),Yes,04/02/2027,07/02/2027,,Jain food,,Confirmed
+KTS-1145,2026-11-19 03:47,Chetan Agarwal,chetan.agarwal@postman.com,96534-65477,Postman,delegate,TRUE,2027-02-04,2027-02-07,,no,,Confirmed
+KTS-1146,2026-11-19 05:15,Sunil Shah,sunil.shah@juspay.com,96889-37130,JusPay,Sponsor Staff,Yes please,2027-02-03,5 February,,,,CANCELED
+KTS-1147,2026-11-19 06:33,Ananya Qureshi,aqureshi16@groww.com,+91 90574 36722,Groww,Delegate,Yes,04/02/2027,2027-02-07,,,,Confirmed
+KTS-1148,2026-11-19 10:56,Priya Testani,priya.testani@thoughtworks.com,9278237929,Thoughtworks,Delegate (Early bird),yes,6th Feb,07-02-2027,,NA,,Confirmed
+KTS-1149,2026-11-19 12:49,Kabir Dutta,kdutta27@infosys.com,09397623447,Infosys Limited,Delegate (Early bird),Yes,4 Feb 2027,5 Feb 2027,,no,,Confirmed
+KTS-1150,2026-11-19 17:35,Sneha Das,sdas78@swiggy.com,93967-29973,Swiggy,Delegate,Yes,5 Feb 2027,7 February,arnav.gupta@swiggy.com,N/A,,Confirmed
+KTS-1151,2026-11-19 21:00,Chetan Shetty,cshetty14@persistent.com,90078-60884,Persistent,DELEGATE,Y,4 Feb 2027,7 Feb 2027,,no,,Confirmed
+KTS-1152,2026-11-20 01:47,Vikram Gill,vikram.gill@meesho.com,09563187821,Meesho,Delegate,TRUE,2027-02-04,2027-02-07,,-,,Confirmed
+KTS-1153,2026-11-20 03:56,Kriti Thomas,kriti.thomas@infosys.com,99311-73517,infosys,DELEGATE,Yes,04/02/2027,07/02/2027,,None,,Confirmed
+KTS-1154,2026-11-20 05:54,Ayesha Reddy,ayesha.reddy@gmail.com,91881-13311,Student - NIT Goa,Delegate,yes,2027-02-03,2027-02-07,,,,Confirmed
+KTS-1155,2026-11-20 06:23,Amit Kamat,akamat62@hasura.com,9320824929,hasura,sponsor,TRUE,Feb 4,05-02-2027,,Jain food,,Confirmed
+KTS-1156,2026-11-20 07:31,Siddharth Deshpande,siddharth.deshpande@zerodha.com,9160582494,zerodha,Delegate,Yes,2027-02-04,Feb 7,Swati K,None,,Confirmed
+KTS-1157,2026-11-20 09:52,Divya Pillai,divya.pillai@brightlane.com,+91 97637 99090,Brightlane AI,Delegate,Yes,04-02-2027,2027-02-07,,Nut allergy,,Confirmed
+KTS-1158,2026-11-20 14:10,Sachin Shah,sshah53@juspay.com,+919840291693,Juspay,DELEGATE,TRUE,04/02/2027,07/02/2027,Yash Qureshi,Nut allergy,,Confirmed
+KTS-1159,2026-11-20 16:27,Pranav Deshpande,pranav.deshpande@outlook.com,9159037272,Independent consultant,delegate,Yes,4 Feb 2027,2027-02-08,vikram.sethi@outlook.com,,,Confirmed
+KTS-1160,2026-11-20 20:00,Kriti Pillai,kriti.pillai@postman.com,+91 96200 47955,Postman Inc,DELEGATE,TRUE,04/02/2027,5 Feb 2027,,Vegetarian,Will mostly stay at my parents' place in Margao,Confirmed
+KTS-1161,2026-11-20 20:25,Vivek Pillai,vpillai16@cred.com,+919281040232,Cred,Panel Speaker,yes,03/02/2027,Feb 7,,,,Confirmed
+KTS-1162,2026-11-20 23:39,Vidya Iyer,vidya.iyer@postman.com,09891954184,Postman Inc,delegate,Yes please,04/02/2027,05/02/2027,,-,,Confirmed
+KTS-1163,2026-11-21 03:32,Chetan Joshi,cjoshi37@phonepe.com,+91 92960 62541,PhonePe Pvt Ltd,Delegate,TRUE,03/02/2027,06/02/2027,,-,,Confirmed
+KTS-1164,2026-11-21 04:57,Dev Bhatia,dev.bhatia@zoho.com,+91 98452 51128,Zoho Corp,delegate,Yes please,03/02/2027,2027-02-07,,,,Confirmed
+KTS-1165,2026-11-21 09:19,Neha DSouza,ndsouza71@groww.com,+919678838270,groww,Delegate,Y,4 Feb 2027,Feb 7,,,,Confirmed
+KTS-1166,2026-11-21 13:39,Pooja Saxena,pooja.saxena@infosys.com,+91 92722 57482,Infosys,Delegate,Y,2027-02-04,5 February,,,,Confirmed
+KTS-1167,2026-11-21 16:52,Shreya Malhotra,shreya.malhotra@phonepe.com,9279767359,Phonepe,delegate,yes,04/02/2027,6 February,,,,Confirmed
+KTS-1168,2026-11-21 20:40,Bhavna Bhatia,bbhatia79@quanta.com,+919875492854,Quanta Bits,Delegate,Yes please,03-02-2027,Feb 6,,nil,,Confirmed
+KTS-1169,2026-11-22 00:09,Imran Pillai,imran.pillai@postman.com,97200-41339,Postman Inc,Delegate (Early bird),N,04/02/2027,7 February,,,,Confirmed
+KTS-1170,2026-11-22 01:26,Tara Rao,tara.rao@postman.com,+91 93615 20211,Postman,delegate,Y,04/02/2027,2027-02-07,Tanvi Kamat,Jain food,,Confirmed
+KTS-1171,2026-11-22 05:23,Aruna Mathew,amathew24@hasura.com,9625674437,Hasura,DELEGATE,Yes,2027-02-05,2027-02-07,,N/A,,Confirmed
+KTS-1172,2026-11-22 06:46,Sachin Dutta,sachin.dutta@meesho.com,+91 95971 49782,Meesho,Delegate,TRUE,2027-02-05,2027-02-07,,no,,Confirmed
+KTS-1173,2026-11-22 08:21,Kunal Chatterjee,kunal.chatterjee@wipro.com,+91 90376 36646,Wipro Ltd,Sponsor - Gold,Yes,Feb 4,07/02/2027,,NA,,Cancelled - refund issued
+KTS-1174,2026-11-22 09:00,Rahul Pereira,rahul.pereira@cred.com,+919544525614,Cred,delegate,yes,05-02-2027,04/02/2027,,-,,Confirmed
+KTS-1175,2026-11-22 13:25,Deepa Naik,dnaik32@zerodha.com,9878959755,Zerodha,sponsor,TRUE,3 February,5 February,Rahul Singh,nil,,Confirmed
+KTS-1176,2026-11-22 14:52,Tarun Kapoor,tkapoor25@ola.com,92152-79222,Ola,Sponsor,Yes,2027-02-04,2027-02-07,,Jain food,,Confirmed
+KTS-1177,2026-11-22 16:46,Suresh Pillai,spillai63@hasura.com,+919853390643,Hasura,DELEGATE,TRUE,04/02/2027,07/02/2027,,None,,Confirmed
+KTS-1178,2026-11-22 18:15,Aisha Khan,aisha.khan@gmail.com,+919058766236,Self-employed,Delegate,Yes,04/02/2027,2027-02-07,,,,Confirmed
+KTS-1179,2026-11-22 20:14,Arjun Verma,arjun.verma@persistent.com,09132714712,Persistent Systems,delegate,TRUE,Feb 4,7 February,deepa.rao@zoho.com,,,Confirmed
+KTS-1180,2026-11-22 22:06,Kiran Kulkarni,kiran.kulkarni@groww.com,+91 94129 79582,Groww,DELEGATE,Yes,4 Feb 2027,2027-02-07,,,,Confirmed
+KTS-1181,2026-11-23 01:08,Omkar Pillai,omkar.pillai@freshworks.com,+919526799537,Freshworks Inc.,Delegate,yes,04/02/2027,Feb 7,,N/A,,Confirmed
+KTS-1182,2026-11-23 06:06,Fatima Das,fatima.das@browserstack.com,09448568349,Browserstack,sponsor,Yes,4th Feb,6 Feb 2027,,,,Confirmed
+KTS-1183,2026-11-23 10:08,Pranav Fernandes,pranav.fernandes@ola.com,09359806432,ANI Technologies (Ola),delegate,TRUE,4th Feb,Feb 7,,Vegetarian,,Confirmed
+KTS-1184,2026-11-23 11:43,Rajesh Mehta,rajesh.mehta@ola.com,+919538588639,ANI Technologies (Ola),delegate,yes,Feb 5,6th Feb,,,,Confirmed
+KTS-1185,2026-11-23 14:38,Arjun Bhatia,abhatia71@phonepe.com,09290995805,Phonepe,delegate,Yes,04/02/2027,05/02/2027,,,,Confirmed
+KTS-1186,2026-11-23 17:59,Imran Thomas,imran.thomas@freshworks.com,+919187135817,Freshworks,delegate,Y,03/02/2027,07/02/2027,,,,Confirmed
+KTS-1187,2026-11-23 22:31,Shreya Kulkarni,shreya.kulkarni@cred.com,91267-54693,Cred,delegate,Yes,04/02/2027,7th Feb,,nil,,Confirmed
+KTS-1188,2026-11-24 03:08,Anjali Pereira,anjali.pereira@tcs.com,94491-05536,TCS,Delegate,Yes,04/02/2027,6 Feb 2027,,,,CANCELED
+KTS-1189,2026-11-24 06:13,Nikhil Pillai,nikhil.pillai@zerodha.com,+91 91075 36951,Zerodha,delegate,Yes please,Feb 4,07-02-2027,Rhea S,Nut allergy,,Confirmed
+KTS-1190,2026-11-24 10:57,Jatin George,jatin.george@zoho.com,9715950869,Zoho,Delegate (Early bird),Yes,Feb 4,5 February,Rajesh Fernandes,nil,,Confirmed
+KTS-1191,2026-11-24 11:23,Lata Kamat,lata.kamat@hasura.com,+919194225287,Hasura,delegate,TRUE,Feb 4,05-02-2027,,NA,,Confirmed
+KTS-1192,2026-11-24 15:23,Ishaan Verma,iverma38@postman.com,9219647795,Postman,DELEGATE,TRUE,04/02/2027,7th Feb,,,,Confirmed
+KTS-1193,2026-11-24 18:57,Aarav Pereira,aarav.pereira@pixelwise.com,09025946193,Pixelwise Studio,Delegate (Early bird),Yes please,03/02/2027,7th Feb,,Vegetarian,,Confirmed
+KTS-1194,2026-11-24 23:06,Aruna Chatterjee,aruna.chatterjee@outlook.com,09608223379,Independent consultant,Delegate,Yes please,4 February,2027-02-07,UDAY.VERMA@OUTLOOK.COM,Nut allergy,,Confirmed
+KTS-1195,2026-11-25 02:51,Sneha Shetty,sneha.shetty@postman.com,+919656572230,Postman,DELEGATE,Yes,04/02/2027,Feb 7,,,,Confirmed
+KTS-1196,2026-11-25 04:13,Nandini Iyer,nandini.iyer@tcs.com,91327-24905,TCS,delegate,Y,2027-02-05,7 Feb 2027,,N/A,,Confirmed
+KTS-1197,2026-11-25 06:31,Aruna Deshpande,aruna.deshpande@ola.com,9894934003,Ola,Delegate,Yes please,2027-02-04,2027-02-07,,,,Confirmed
+KTS-1198,2026-11-25 06:56,Anjali Chopra,achopra75@atlassian.com,9936808016,Atlassian,Delegate,Yes,04-02-2027,2027-02-07,,,,Confirmed
+KTS-1199,2026-11-25 11:30,Ananya Arora,aarora77@groww.com,+919913946053,Groww,Delegate (Early bird),Yes please,4 February,7 Feb 2027,,N/A,,Confirmed
+KTS-1200,2026-11-25 12:16,Sachin Kamat,sachin.kamat@juspay.com,9106068307,JusPay,Delegate,Yes,4 Feb 2027,07-02-2027,,no,,Confirmed
+KTS-1201,2026-11-25 13:18,Lata Agarwal,lata.agarwal@juspay.com,09155352022,Juspay,Delegate,yes,4th Feb,2027-02-07,,no,,Confirmed
+KTS-1202,2026-11-25 17:16,Gita Khan,gita.khan@groww.com,96419-29581,groww,Delegate,Yes please,Feb 3,06/02/2027,,,,Confirmed
+KTS-1203,2026-11-25 17:46,Uday Pereira,uday.pereira@hasura.com,+91 98303 46946,Hasura,Sponsor,Yes please,04/02/2027,7 February,,,,Confirmed
+KTS-1204,2026-11-25 18:45,Varun Nair,varun.nair@outlook.com,95651-88349,Independent consultant,Delegate,Y,7 February,4 Feb 2027,Arjun P,,,Confirmed
+KTS-1205,2026-11-25 22:40,Vidya Shah,vidya.shah@wipro.com,9774729746,Wipro Ltd,Delegate,no,,,,NA,,Confirmed
+KTS-1206,2026-11-26 01:51,Fatima Pereira,fatima.pereira@infosys.com,09756562292,Infosys Ltd,Delegate,TRUE,04/02/2027,07/02/2027,,NA,,Confirmed
+KTS-1207,2026-11-26 04:31,Suresh Naik,suresh.naik@gmail.com,9792494761,Self-employed,Delegate (Early bird),Yes,2027-02-04,6 Feb 2027,,,,Confirmed
+KTS-1208,2026-11-26 07:13,Kavya Saxena,kavya.saxena@postman.com,+91 96001 96141,Postman Inc,Delegate,Yes,4th Feb,07-02-2027,Pallavi B,,,Confirmed
+KTS-1209,2026-11-26 11:37,Anjali Rao,anjali.rao@atlassian.com,97541-47805,Atlassian,delegate,Yes,2027-02-04,2027-02-07,Ritu Khan,,,Confirmed
+KTS-1210,2026-11-26 13:20,Ritu Banerjee,ritu.banerjee@persistent.com,9900495911,Persistent,Delegate,Y,2027-02-05,2027-02-07,,,,Confirmed
+KTS-1211,2026-11-26 14:50,Manish Fernandes,mfernandes93@zerodha.com,+919070979215,Zerodha Broking,Delegate (Early bird),N,Feb 4,7th Feb,,nil,,Confirmed
+KTS-1212,2026-11-26 18:02,Imran Kapoor,imran.kapoor@razorpay.com,09470043899,Razorpay Software Pvt Ltd,DELEGATE,Yes,04/02/2027,2027-02-05,,,,Confirmed
+KTS-1213,2026-11-26 19:52,Ritu Dutta,ritu.dutta@gmail.com,09766583895,Student - BITS Goa,Student,TRUE,03/02/2027,07/02/2027,,NA,,Confirmed
+KTS-1214,2026-11-26 23:50,Swati Sethi,ssethi83@atlassian.com,9203104731,Atlassian,Sponsor Staff,Yes,2027-02-04,07/02/2027,,,,Confirmed
+KTS-1215,2026-11-27 02:09,Ramesh Desai,ramesh.desai@hasura.com,09069864774,hasura,Sponsor Staff,Yes,2027-02-03,2027-02-05,,,,Confirmed
+KTS-1216,2026-11-27 03:57,Kiran Iyer,kiran.iyer@outlook.com,93062-08159,Independent consultant,sponsor,Yes,2027-02-04,2027-02-05,vikram.singh@outlook.com,,,Confirmed
+KTS-1217,2026-11-27 07:58,Ritu Ansari,ritu.ansari@phonepe.com,+91 93042 06030,Phonepe,delegate,"No, I live in Panjim",4 Feb 2027,2027-02-05,,Jain food,,Confirmed
+KTS-1218,2026-11-27 10:33,Priya Verma,priya.verma@atlassian.com,09022231732,atlassian,Delegate,Yes,Feb 6,7 Feb 2027,,,,Cancelled
+KTS-1219,2026-11-27 14:42,test test,qa+reg1@konkansummit.in,1234567890,test,Delegate,Yes,2027-02-04,2027-02-07,,,,Confirmed
+KTS-1220,2026-11-27 19:42,Rohan Sharma,rohan.sharma@brightlane.com,9341698013,Brightlane AI,Delegate,Yes please,04/02/2027,07/02/2027,,Nut allergy,,CANCELED
+KTS-1221,2026-11-27 21:35,Ishaan Hegde,ishaan.hegde@zoho.com,+919819521654,Zoho,DELEGATE,Y,3 February,06/02/2027,,N/A,,Confirmed
+KTS-1222,2026-11-28 00:46,Omkar Mishra,omkar.mishra@quanta.com,09895581186,Quanta Bits,speaker,Yes,04/02/2027,06-02-2027,,,,Confirmed
+KTS-1223,2026-11-28 01:56,Lakshmi Desai,lakshmi.desai@tcs.com,9330634076,TCS,Delegate (Early bird),TRUE,2027-02-04,5 February,,Nut allergy,,Confirmed
+KTS-1224,2026-11-28 06:16,Varun DSouza,varun.dsouza@tcs.com,+91 93243 23361,TCS,Delegate,yes,04/02/2027,2027-02-06,,None,,Confirmed
+KTS-1225,2026-11-28 06:40,Rajesh Gill,rgill79@gmail.com,09208245408,Student - BITS Goa,Student,TRUE,04/02/2027,2027-02-07,,-,,Confirmed
+KTS-1226,2026-11-28 11:37,Amit Reddy,areddy40@tcs.com,+919547519760,Tata Consultancy Services,Delegate,yes,Feb 4,07/02/2027,,NA,,Confirmed
+KTS-1227,2026-11-28 13:51,Sara Dutta,sara.dutta@ola.com,9540940179,OLA,Delegate,Yes please,04/02/2027,2027-02-06,,Vegetarian,,Confirmed
+KTS-1228,2026-11-28 16:07,Kunal Shetty,kshetty19@cred.com,+91 96094 31139,CRED,Delegate,yes,4 February,2027-02-07,,Wheelchair user,,Confirmed
+KTS-1229,2026-11-28 19:06,Aarav Mathew,amathew4@phonepe.com,+919292775631,PhonePe Pvt Ltd,Sponsor - Gold,No,,,,nil,,Confirmed
+KTS-1230,2026-11-28 20:25,Tanvi Iyer,tanvi.iyer@outlook.com,09976702447,Independent consultant,Delegate,Yes,04-02-2027,5 Feb 2027,,NA,,Confirmed
+KTS-1231,2026-11-28 23:12,Kunal Mehta,kunal.mehta@hasura.com,09401258002,Hasura,delegate,yes,05-02-2027,Feb 7,,,,Confirmed
+KTS-1232,2026-11-29 00:19,Rajesh Fernandes,rfernandes58@zoho.com,+91 99874 10735,ZOHO,Delegate,Yes,2027-02-04,2027-02-07,,N/A,,cancelled
+KTS-1233,2026-11-29 03:09,Dev Pillai,dpillai93@tcs.com,90303-40012,TCS,Delegate,Yes,4th Feb,2027-02-05,,nil,,Confirmed
+KTS-1234,2026-11-29 04:51,Vidya Rao,vrao46@postman.com,+91 90848 78808,Postman Inc,Sponsor - Gold,Yes,04/02/2027,2027-02-05,,Nut allergy,,Confirmed
+KTS-1235,2026-11-29 06:03,Nikhil Chatterjee,nikhil.chatterjee@browserstack.com,+919623532772,Browserstack,Sponsor,Y,2027-02-04,05/02/2027,,Jain food,,Confirmed
+KTS-1236,2026-11-29 09:44,Farhan Hegde,farhan.hegde@zerodha.com,+91 95094 21161,zerodha,DELEGATE,Yes,4th Feb,2027-02-07,,,,Confirmed
+KTS-1237,2026-11-29 11:24,Mira Qureshi,mira.qureshi@postman.com,9979486240,Postman Inc,DELEGATE,Yes,04/02/2027,07/02/2027,,,,Confirmed
+KTS-1238,2026-11-29 12:54,Yash Dutta,ydutta15@swiggy.com,+91 97007 52690,Swiggy,Delegate (Early bird),Yes,2027-02-06,2027-02-07,neha.rao@swiggy.com,nil,,Confirmed
+KTS-1239,2026-11-29 13:30,Kriti Dutta,kdutta85@northstar.com,+91 92942 50946,Northstar Analytics,Delegate,Y,4 February,2027-02-07,,NA,,Confirmed
+KTS-1240,2026-11-29 17:05,Amit Rao,amit.rao@swiggy.com,96935-15169,swiggy,Sponsor Staff,Yes,04-02-2027,2027-02-05,irao84@swiggy.com,Vegetarian,,Confirmed
+KTS-1241,2026-11-29 21:44,Rohan Iyer,rohan.iyer@gmail.com,9290477582,Student - NIT Goa,Delegate,Yes,03/02/2027,7 Feb 2027,,,,Confirmed
+KTS-1242,2026-11-29 23:41,Meera Nair,meera.contest.winner@gmail.com,+919937442603,Phonepe,Delegate,TRUE,06-02-2027,2027-02-07,,,,Confirmed
+KTS-1243,2026-11-30 02:15,Rajesh Shah,rajesh.shah@atlassian.com,9774409803,Atlassian,Sponsor - Gold,TRUE,4th Feb,2027-02-05,,None,,Confirmed
+KTS-1244,2026-11-30 03:56,Chetan Sharma,csharma71@quanta.com,9540937679,Quanta Bits,Delegate,TRUE,03/02/2027,06-02-2027,,Nut allergy,,cancelled
+KTS-1245,2026-11-30 05:46,Varun Arora,varun.arora@postman.com,9397696084,Postman Inc,delegate,Y,2027-02-04,7 February,,Vegetarian,,Confirmed
+KTS-1246,2026-11-30 08:48,Arnav Sharma,asharma95@zerodha.com,09690736074,Zerodha Broking,delegate,yes,04/02/2027,05/02/2027,meera.mehta@zerodha.com,,,Confirmed
+KTS-1247,2026-11-30 11:28,Tara Ghosh,tara.ghosh@pixelwise.com,09518291812,Pixelwise Studio,DELEGATE,TRUE,04/02/2027,07/02/2027,,,,Confirmed
+KTS-1248,2026-11-30 15:35,Tanvi Kamat,tanvi.kamat@gmail.com,+919910275925,Freelance,Delegate (Early bird),Yes please,05/02/2027,07/02/2027,tara.rao@postman.com,nil,,Confirmed
+KTS-1249,2026-11-30 18:18,Arjun Deshpande,arjun.deshpande@ola.com,91651-96098,OLA,delegate,N,4th Feb,Feb 7,,Nut allergy,,Confirmed
+KTS-1250,2026-11-30 19:21,Nandini Dutta,nandini.dutta@tidepool.com,09502853551,Tidepool Software,Delegate,Yes,5 Feb 2027,07/02/2027,Sanjay Dutta,Nut allergy,,Confirmed
+KTS-1251,2026-11-30 20:45,Joseph Iyer,joseph.iyer@zerodha.com,+91 97225 49911,Zerodha Broking,Speaker (Keynote),Yes,3 Feb 2027,07/02/2027,,Vegetarian,,Confirmed
+KTS-1252,2026-11-30 21:48,Naina Thomas,naina.thomas@groww.com,+919152994564,groww,DELEGATE,Yes,4 February,2027-02-05,,Jain food,,Confirmed
+KTS-1253,2026-12-01 02:05,Ritu Khan,rkhan14@codebuddy.com,9108242147,Codebuddy Labs,Delegate (Early bird),Yes please,2027-02-05,Feb 6,,,,Confirmed
+KTS-1254,2026-12-01 06:54,Dev Verma,dev.verma@razorpay.com,+91 97271 97903,Razorpay Software Pvt Ltd,Speaker,yes,Feb 5,2027-02-07,,None,,Confirmed
+KTS-1255,2026-12-01 10:32,Anjali Saxena,anjali.saxena@tidepool.com,9722855536,Tidepool Software,Delegate,not needed,,,,Nut allergy,,Confirmed
+KTS-1256,2026-12-01 14:18,Priya Ansari,pansari80@swiggy.com,+919505933859,swiggy,Delegate (Early bird),yes,4 February,2027-02-07,LAKSHMI.VERMA@SWIGGY.COM,Nut allergy,,Confirmed
+KTS-1257,2026-12-01 17:55,Lakshmi Gill,lakshmi.gill@thoughtworks.com,+919802173862,Thoughtworks,DELEGATE,Yes,4 February,2027-02-07,nbhat37@thoughtworks.com,-,,Confirmed
+KTS-1258,2026-12-01 22:02,Mohit Gupta,mgupta93@groww.com,09992657352,Groww,Delegate,Yes,2027-02-03,7 Feb 2027,,nil,,Confirmed
+KTS-1259,2026-12-02 01:02,Neha Chopra,nchopra3@phonepe.com,+919923095274,Phonepe,DELEGATE,yes,6 February,2027-02-07,,,,Confirmed
+KTS-1260,2026-12-02 05:53,Neha Chatterjee,neha.chatterjee@swiggy.com,09399113743,Bundl Technologies (Swiggy),Delegate (Early bird),Y,04/02/2027,7th Feb,CDSOUZA10@SWIGGY.COM,,,Confirmed
+KTS-1261,2026-12-02 07:33,Anil Chatterjee,anil.chatterjee@northstar.com,+919216826293,Northstar Analytics,Delegate (Early bird),No,,,,-,,Confirmed
+KTS-1262,2026-12-02 10:57,Gaurav Fernandes,gaurav.fernandes@gmail.com,+91 92575 09804,Freelance,DELEGATE,yes,05/02/2027,07/02/2027,,,,Confirmed
+KTS-1263,2026-12-02 13:47,Pallavi Reddy,pallavi.reddy@browserstack.com,9055574385,BrowserStack,Delegate,Y,03/02/2027,7 February,,Need roll-in shower (wheelchair),,Confirmed
+KTS-1264,2026-12-02 14:27,Nandini Kapoor,nandini.kapoor@gmail.com,+919748797981,Student - NIT Goa,Delegate,Y,2027-02-05,4 Feb 2027,,NA,,Confirmed
+KTS-1265,2026-12-02 15:18,Mira Fernandes,mfernandes88@wipro.com,+91 93512 08324,WIPRO,delegate,Yes please,2027-02-04,06/02/2027,,Jain food,,Confirmed
+KTS-1266,2026-12-02 17:29,Pallavi Sharma,psharma37@hasura.com,95788-09462,hasura,Delegate (Early bird),Yes,3 February,2027-02-06,,,,Confirmed
+KTS-1267,2026-12-02 19:40,Mira Gupta,mira.gupta@meesho.com,98638-50182,meesho,Delegate,yes,04/02/2027,07/02/2027,,nil,,Confirmed
+KTS-1268,2026-12-02 23:10,Yash Qureshi,yash.qureshi@thoughtworks.com,+919000941016,Thoughtworks,DELEGATE,Yes,4 February,7 February,gita naik,,,Confirmed
+KTS-1269,2026-12-03 01:43,Lata Reddy,lata.reddy@freshworks.com,9511336336,Freshworks Inc.,Delegate,Yes,04-02-2027,Feb 7,,Mobility impaired,,Confirmed
+KTS-1270,2026-12-03 04:04,Harish Mehta,harish.mehta@postman.com,09211047824,Postman,Speaker,Yes,04/02/2027,7th Feb,,,,Confirmed
+KTS-1271,2026-12-03 08:46,Samir Das,samir.das@infosys.com,9636295430,Infosys Limited,DELEGATE,"No, I live in Panjim",2027-02-04,2027-02-05,,-,,Confirmed
+KTS-1272,2026-12-03 10:53,Chetan DSouza,cdsouza10@swiggy.com,9095536947,Swiggy,DELEGATE,yes,04/02/2027,2027-02-07,Neha Chatterjee,,,Confirmed
+KTS-1273,2026-12-03 11:55,Rhea Bhatia,rhea.bhatia@zerodha.com,09880941610,zerodha,DELEGATE,Yes please,Feb 4,2027-02-05,Imran G,nil,,Confirmed
+KTS-1274,2026-12-03 14:23,Kabir Ghosh,kabir.ghosh@persistent.com,9042655432,Persistent Systems Ltd,delegate,No - local,,,,no,,Confirmed
+KTS-1275,2026-12-03 17:32,Vikram Singh,vikram.singh@outlook.com,+91 94869 19757,Independent consultant,Delegate,Y,2027-02-04,2027-02-05,KIRAN.IYER@OUTLOOK.COM,NA,,Confirmed
+KTS-1276,2026-12-03 20:46,Naina Chopra,naina.chopra@meesho.com,+919351125063,meesho,Sponsor,Y,04/02/2027,05/02/2027,,,,Confirmed
+KTS-1277,2026-12-03 21:58,Anil Saxena,asaxena11@persistent.com,+919675402858,Persistent,delegate,"No, I live in Panjim",2027-02-04,7 February,,,,Confirmed
+KTS-1278,2026-12-04 01:22,Suresh George,sgeorge35@phonepe.com,9268273309,Phonepe,Delegate,Yes please,05/02/2027,07/02/2027,,Jain food,,Confirmed
+KTS-1279,2026-12-04 02:58,Kavya Qureshi,kavya.qureshi@postman.com,90067-83417,Postman,DELEGATE,TRUE,04-02-2027,5 Feb 2027,,-,,Confirmed
+KTS-1280,2026-12-04 07:07,Suresh Sharma,suresh.sharma@tcs.com,9099120670,Tata Consultancy Services Ltd,delegate,TRUE,Feb 4,05/02/2027,,None,Cancel - manager didn't approve travel,Confirmed
+KTS-1281,2026-12-04 10:34,Isha Rao,irao84@swiggy.com,9375065420,Bundl Technologies (Swiggy),DELEGATE,Yes please,04-02-2027,05/02/2027,amit rao,,,Confirmed
+KTS-1282,2026-12-04 11:17,Lakshmi Verma,lakshmi.verma@swiggy.com,9393863050,Bundl Technologies (Swiggy),Delegate,Yes,5th Feb,7 Feb 2027,priya ansari,no,,Confirmed
+KTS-1283,2026-12-04 15:46,Sneha Mathew,sneha.mathew@infosys.com,+919361927680,Infosys Limited,sponsor,not needed,2027-02-03,2027-02-05,,,,Confirmed
+KTS-1284,2026-12-04 19:02,Pranav Pillai,pranav.pillai@meesho.com,96910-77713,Meesho,Delegate (Early bird),yes,04/02/2027,07/02/2027,,Uses a wheelchair - need accessible room,,Confirmed
+KTS-1285,2026-12-04 23:46,Test User,test@konkansummit.in,9999999999,Konkan Summit,Delegate,Yes,2027-02-04,2027-02-07,,,,Confirmed
+KTS-1286,2026-12-05 01:57,Rajesh Saxena,rajesh.saxena@northstar.com,96608-88983,Northstar Analytics,Delegate,Yes please,4th Feb,Feb 7,,-,,Confirmed
+KTS-1287,2026-12-05 02:32,Kriti Shetty,kshetty47@zerodha.com,95516-62466,Zerodha,Delegate,yes,4th Feb,07/02/2027,,Nut allergy,,Confirmed
+KTS-1288,2026-12-05 05:51,Neha Arora,narora48@postman.com,9693989085,Postman Inc,Sponsor Staff,Yes please,2027-02-01,2027-02-05,,None,Coming a day early,Cancelled
+KTS-1289,2026-12-05 09:49,Swati Kamat,skamat48@zerodha.com,+91 97514 40579,zerodha,Delegate,Yes,4 February,2027-02-07,Siddharth D,,,Confirmed
+KTS-1290,2026-12-05 13:44,Lata Gupta,lgupta62@razorpay.com,+91 95478 58110,RazorPay,Delegate (Early bird),Yes please,04-02-2027,7 February,,Jain food,,Confirmed
+KTS-1291,2026-12-05 17:33,Ritu Deshpande,ritu.deshpande@juspay.com,09756838033,JusPay,Delegate,Yes,04/02/2027,7th Feb,,-,,Confirmed
+KTS-1292,2026-12-05 22:21,Tarun Sethi,tarun.sethi@pixelwise.com,+919273602356,Pixelwise Studio,Delegate (Early bird),Yes,2027-02-05,2027-02-06,,,,CANCELED
+KTS-1293,2026-12-06 00:14,Gaurav George,gaurav.george@tidepool.com,+91 93968 80227,Tidepool Software,Delegate (Early bird),Yes,4 Feb 2027,2027-02-07,,nil,,Confirmed
+KTS-1294,2026-12-06 04:47,Ayesha Chatterjee,ayesha.chatterjee@hasura.com,9760288795,hasura,Delegate,Yes please,Feb 4,2027-02-06,,,,Confirmed
+KTS-1295,2026-12-06 07:23,Harish Sethi,harish.sethi@persistent.com,9355532631,Persistent,Delegate,Yes please,4 Feb 2027,2027-02-07,,"wheelchair user, accessible bathroom pls",,Confirmed
+KTS-1296,2026-12-06 11:28,Bhavna Malhotra,bhavna.malhotra@wipro.com,+91 98630 32129,Wipro,DELEGATE,not needed,,,,Nut allergy,,Confirmed
+KTS-1297,2026-12-06 13:57,Pallavi Bhat,pallavi.bhat@freshworks.com,+919066318524,Freshworks,Delegate,yes,04/02/2027,07/02/2027,kavya saxena,,,Confirmed
+KTS-1298,2026-12-06 15:20,Priya Sinha,priya.sinha@meesho.com,09643479071,meesho,Delegate,Yes,2027-02-04,2027-02-07,,wheelchair,,Confirmed
+KTS-1299,2026-12-06 18:35,Sara Rao,sara.rao@infosys.com,9539244878,INFOSYS,delegate,Yes,05/02/2027,06/02/2027,,-,,Confirmed
+KTS-1300,2026-12-06 23:20,Ayesha Shetty,ayesha.shetty@wipro.com,+919259486761,Wipro,delegate,Yes,4 February,06-02-2027,,,,Confirmed
+KTS-1301,2026-12-07 03:41,Gita Chopra,gita.chopra@gmail.com,+919580709310,Self-employed,Delegate,Yes,3 Feb 2027,2027-02-07,,nil,,Confirmed
+KTS-1302,2026-12-07 08:29,Rohan Bose,rohan.bose@meesho.com,09116030459,Meesho,Delegate,no,5th Feb,7 Feb 2027,,Jain food,,Confirmed
+KTS-1303,2026-12-07 12:18,Maria Saxena,msaxena52@razorpay.com,+919657352909,Razorpay Software Pvt Ltd,Delegate,Yes,4 Feb 2027,2027-02-07,kbose96@outlook.com,,,Confirmed
+KTS-1304,2026-12-07 14:47,Rhea Sharma,rhea.sharma@atlassian.com,+91 94042 99929,atlassian,Delegate,Yes please,2027-02-05,6 February,,N/A,,CANCELED
+KTS-1305,2026-12-07 18:37,Rahul Agarwal,rahul.agarwal@thoughtworks.com,93913-35798,ThoughtWorks,DELEGATE,Yes please,05/02/2027,06/02/2027,,-,Will mostly stay at my parents' place in Margao,Confirmed
+KTS-1306,2026-12-07 22:39,Lata  Gupta ,latagupta12@gmail.com,+91 95478 58110,Razorpay Software Pvt Ltd,delegate,Yes please,04/02/2027,07/02/2027,,,,Confirmed
+KTS-1307,2026-12-08 00:42,Aruna Deshpande,aruna.deshpande@ola.com,9894934003,ANI Technologies (Ola),delegate,Y,5 February,2027-02-06,,NA,Updated travel dates,Confirmed
+KTS-1308,2026-12-08 04:24,Ramesh D.,ramesh.desai@hasura.com,+91 90698 64774,hasura,sponsor,Yes,03-02-2027,2027-02-05,,Jain food,,Confirmed
+KTS-1309,2026-12-08 05:00,Anil  Saxena ,anilsaxena69@gmail.com,09675402858,Persistent,Delegate,not needed,,,,Jain food,,Confirmed
+KTS-1310,2026-12-08 07:14,Vidya S.,vidya.saxena@quanta.com,09314683531,Quanta Bits,delegate,Yes,Feb 4,2027-02-05,,N/A,,Confirmed
+KTS-1311,2026-12-08 10:51,Vidya Shetty,vidya.shetty@northstar.com,09119335845,Northstar Analytics,delegate,Yes,04/02/2027,2027-02-07,akash mehta,None,Updated travel dates,Confirmed
+KTS-1312,2026-12-08 14:32,Sara D.,sara.deshpande@browserstack.com,+91 96637 69616,Browserstack,Delegate,yes,Feb 4,5th Feb,,-,,Confirmed
+KTS-1313,2026-12-08 15:38,Nandini I.,nandini.iyer@tcs.com,+91 91327 24905,Tata Consultancy Services Ltd,Delegate,Yes,2027-02-05,07/02/2027,,Vegetarian,,Confirmed
+KTS-1314,2026-12-08 20:00,Aarav M.,amathew4@phonepe.com,9292775631,PhonePe,sponsor,"No, I live in Panjim",2027-02-04,06-02-2027,,,,Confirmed
+KTS-1315,2026-12-08 23:02,Sanjay Arora,sanjay.arora@groww.com,9579756061,Groww,DELEGATE,Yes,2027-02-05,7 February,,Jain food,,Confirmed
+KTS-1316,2026-12-09 00:36,Imran Agarwal,imran.agarwal@ola.com,+919230423927,OLA,Delegate (Early bird),Yes,4th Feb,06/02/2027,,NA,,Confirmed
+KTS-1317,2026-12-09 03:56,aruna mathew,amathew24@hasura.com,+919625674437,hasura,Delegate,TRUE,5 February,07/02/2027,,Jain food,,Confirmed
+KTS-1318,2026-12-09 06:07,ishaan nair,inair31@brightlane.com,+919728986604,Brightlane AI,Delegate (Early bird),yes,04/02/2027,2027-02-07,,nil,,Confirmed
+KTS-1319,2026-12-09 08:55,Tanvi Mehta,tanvi.mehta@ola.com,+91 91171 83091,OLA,Delegate (Early bird),TRUE,03/02/2027,6th Feb,,,,Confirmed
+KTS-1320,2026-12-09 09:45,Sanjay Bhat,sbhat19@zoho.com,93086-34751,Zoho Corp,Delegate,TRUE,4 February,6 February,,,"Plans changed, I can come after all!",Confirmed
+KTS-1321,2026-12-09 13:28,Bhavna Banerjee,BBANERJEE49@SWIGGY.COM,90093-53747,Swiggy,Delegate (Early bird),TRUE,2027-02-04,7 February,fatima mishra,nil,,Confirmed
+KTS-1322,2026-12-09 15:01,Vikram Singh,vikram.singh@outlook.com,94869-19757,Independent consultant,delegate,Yes,Feb 6,07/02/2027,kiran.iyer@outlook.com,Vegetarian,"dates changed, pls update",Confirmed
+KTS-1323,2026-12-09 19:04,samir gill,sgill78@codebuddy.com,+91 93056 13160,Codebuddy Labs,Sponsor Staff,Yes,2027-02-04,2027-02-07,,no,,Confirmed
+KTS-1324,2026-12-09 19:41,tanvi dsouza,tanvi.dsouza@quanta.com,09375633850,Quanta Bits,DELEGATE,yes,04/02/2027,2027-02-06,,,,Confirmed
+KTS-1325,2026-12-09 23:17,Aisha DSouza,adsouza6@swiggy.com,9392496602,swiggy,SPEAKER,Yes please,04-02-2027,2027-02-05,,,Resubmitting with correct dates,Confirmed
+KTS-1326,2026-12-10 02:14,Sara Rao,Sara.rao@infosys.com,95392-44878,Infosys,Delegate,Y,2027-02-05,2027-02-06,,,,Confirmed
+KTS-1327,2026-12-10 03:00,yash das,ydas55@gmail.com,+91 94179 68092,Goa University,Delegate (Early bird),Yes,05/02/2027,7 February,,,,Confirmed
+KTS-1328,2026-12-10 03:39,Neha Arora,narora48@postman.com,96939-89085,Postman,Sponsor Staff,Y,3 February,5 Feb 2027,,Nut allergy,"Plans changed, I can come after all!",Confirmed
+KTS-1329,2026-12-10 06:57,sneha shetty,sneha.shetty@postman.com,9656572230,Postman Inc,Delegate,Yes please,2027-02-04,07-02-2027,,,,Confirmed
+KTS-1330,2026-12-10 08:24,Amit  Chatterjee ,amitchatterjee49@gmail.com,95925-94428,meesho,DELEGATE,Yes please,04-02-2027,2027-02-07,,,,Confirmed
+KTS-1331,2026-12-10 12:19,Kiran Kamat,Kkamat38@gmail.com,+91 95468 76573,Goa University,delegate,TRUE,2027-02-04,2027-02-05,,,,Confirmed
+KTS-1332,2026-12-10 16:02,Kavya Qureshi,KAVYA.QURESHI@POSTMAN.COM,+919006783417,Postman Inc,DELEGATE,TRUE,2027-02-04,2027-02-05,,no,,Confirmed
+KTS-1333,2026-12-10 20:04,Akash Kapoor,akash.kapoor@swiggy.com,+919614503308,Swiggy,Panel Speaker,yes,5th Feb,2027-02-06,,,Updated travel dates,Confirmed
+KTS-1334,2026-12-10 22:16,Vikram  Joshi ,vikramjoshi85@gmail.com,+919523691211,Juspay,Delegate,N,,,,nil,,Confirmed
+KTS-1335,2026-12-10 23:53,Kiran Iyer,kiran.iyer@outlook.com,+91 93062 08159,Independent consultant,Sponsor - Gold,Yes,2027-02-04,06/02/2027,vikram.singh@outlook.com,no,,Confirmed
+KTS-1336,2026-12-11 02:57,Divya Singh,dsingh75@meesho.com,9460033905,Meesho,Delegate (Early bird),Yes,5 Feb 2027,2027-02-06,,-,"dates changed, pls update",Confirmed
+KTS-1337,2026-12-11 03:40,Pooja Bhatia,PBHATIA48@PERSISTENT.COM,+919486774328,Persistent Systems,Delegate,yes,3rd Feb,2027-02-06,,,,Confirmed
+KTS-1338,2026-12-11 06:48,Harish S.,harish.sharma@atlassian.com,09144076030,atlassian,Delegate (Early bird),Yes,04/02/2027,06/02/2027,,,,Confirmed
+KTS-1339,2026-12-11 10:44,Ritu  Banerjee ,ritubanerjee27@gmail.com,09900495911,Persistent Systems Ltd,Delegate (Early bird),Yes,2027-02-05,2027-02-07,,nil,,Confirmed
+KTS-1340,2026-12-11 12:12,Tarun  Kapoor ,tarunkapoor49@gmail.com,+919215279222,Ola,Sponsor - Gold,Yes,04-02-2027,07/02/2027,,Nut allergy,,Confirmed
+KTS-1341,2026-12-11 15:47,Akash Shah,Akash.shah@ola.com,92642-94176,ANI Technologies (Ola),Sponsor Staff,yes,04/02/2027,05/02/2027,,,,Confirmed

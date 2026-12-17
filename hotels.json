@@ -1,0 +1,857 @@
+{
+ "event": "Konkan Tech Summit 2027",
+ "contract_window": {
+  "first_check_in": "2027-02-03",
+  "last_check_out": "2027-02-07"
+ },
+ "hotels": [
+  {
+   "hotel_id": "CB",
+   "name": "Caravela Bay Resort",
+   "is_venue": true,
+   "distance_to_venue_min": 0,
+   "rooms": [
+    {
+     "room_no": "CB-101",
+     "accessible": true
+    },
+    {
+     "room_no": "CB-102",
+     "accessible": true
+    },
+    {
+     "room_no": "CB-103",
+     "accessible": true
+    },
+    {
+     "room_no": "CB-104",
+     "accessible": true
+    },
+    {
+     "room_no": "CB-105",
+     "accessible": true
+    },
+    {
+     "room_no": "CB-106",
+     "accessible": true
+    },
+    {
+     "room_no": "CB-107",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-108",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-109",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-110",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-111",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-112",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-113",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-114",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-115",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-116",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-117",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-118",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-119",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-120",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-121",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-122",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-123",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-124",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-125",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-126",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-127",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-128",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-129",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-130",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-131",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-132",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-133",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-134",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-135",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-136",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-137",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-138",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-139",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-140",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-141",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-142",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-143",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-144",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-145",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-146",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-147",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-148",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-149",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-150",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-151",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-152",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-153",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-154",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-155",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-156",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-157",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-158",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-159",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-160",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-161",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-162",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-163",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-164",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-165",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-166",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-167",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-168",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-169",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-170",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-171",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-172",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-173",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-174",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-175",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-176",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-177",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-178",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-179",
+     "accessible": false
+    },
+    {
+     "room_no": "CB-180",
+     "accessible": false
+    }
+   ]
+  },
+  {
+   "hotel_id": "PG",
+   "name": "Palm Grove Inn",
+   "is_venue": false,
+   "distance_to_venue_min": 6,
+   "rooms": [
+    {
+     "room_no": "PG-101",
+     "accessible": true
+    },
+    {
+     "room_no": "PG-102",
+     "accessible": true
+    },
+    {
+     "room_no": "PG-103",
+     "accessible": true
+    },
+    {
+     "room_no": "PG-104",
+     "accessible": true
+    },
+    {
+     "room_no": "PG-105",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-106",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-107",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-108",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-109",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-110",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-111",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-112",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-113",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-114",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-115",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-116",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-117",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-118",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-119",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-120",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-121",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-122",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-123",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-124",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-125",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-126",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-127",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-128",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-129",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-130",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-131",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-132",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-133",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-134",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-135",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-136",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-137",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-138",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-139",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-140",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-141",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-142",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-143",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-144",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-145",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-146",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-147",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-148",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-149",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-150",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-151",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-152",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-153",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-154",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-155",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-156",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-157",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-158",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-159",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-160",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-161",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-162",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-163",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-164",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-165",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-166",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-167",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-168",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-169",
+     "accessible": false
+    },
+    {
+     "room_no": "PG-170",
+     "accessible": false
+    }
+   ]
+  },
+  {
+   "hotel_id": "SS",
+   "name": "Sunset Sands Hotel",
+   "is_venue": false,
+   "distance_to_venue_min": 12,
+   "rooms": [
+    {
+     "room_no": "SS-201",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-202",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-203",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-204",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-205",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-206",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-207",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-208",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-209",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-210",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-211",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-212",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-213",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-214",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-215",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-216",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-217",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-218",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-219",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-220",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-221",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-222",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-223",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-224",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-225",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-226",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-227",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-228",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-229",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-230",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-231",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-232",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-233",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-234",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-235",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-236",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-237",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-238",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-239",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-240",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-241",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-242",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-243",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-244",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-245",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-246",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-247",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-248",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-249",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-250",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-251",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-252",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-253",
+     "accessible": false
+    },
+    {
+     "room_no": "SS-254",
+     "accessible": false
+    }
+   ]
+  }
+ ],
+ "overflow": {
+  "hotel_id": "OVERFLOW",
+  "name": "City Stay Margao",
+  "distance_to_venue_min": 25,
+  "rate_inr_per_room_night": 9500,
+  "rooms": "unlimited, any label you choose"
+ },
+ "notes": "All contracted rooms are prepaid for every night of the window. Every room can take one or two guests."
+}

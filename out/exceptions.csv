@@ -1,0 +1,105 @@
+reg_id,action,reason
+KTS-1002,EXCLUDED,No accommodation needed ('N')
+KTS-1004,EXCLUDED,No accommodation needed ('N')
+KTS-1008,EXCLUDED,No accommodation needed ('not needed')
+KTS-1010,ROOMMATE_BLOCKED,Mutual roommate request with speaker Kriti Chopra (KTS-1070) cannot be honored; housed solo (Rule 4)
+KTS-1013,DEDUPLICATED,Duplicate submission superseded by KTS-1330 (2026-12-10 08:24)
+KTS-1014,DEDUPLICATED,Duplicate submission superseded by KTS-1316 (2026-12-09 00:36)
+KTS-1018,DEDUPLICATED,Duplicate submission superseded by KTS-1319 (2026-12-09 08:55)
+KTS-1022,EXCLUDED,"Test/dummy submission (asdf, asdf@asdf.com)"
+KTS-1023,EXCLUDED,"Test/dummy submission (Demo Attendee, qa+demo@konkansummit.in)"
+KTS-1029,EXCLUDED,"Cancellation requested in notes: 'Won't be able to attend, please cancel'"
+KTS-1032,DEDUPLICATED,Duplicate submission superseded by KTS-1324 (2026-12-09 19:41)
+KTS-1034,DEDUPLICATED,Duplicate submission superseded by KTS-1315 (2026-12-08 23:02)
+KTS-1035,DEDUPLICATED,Duplicate submission superseded by KTS-1331 (2026-12-10 12:19)
+KTS-1037,EXCLUDED,Registration status is 'Cancelled - refund issued'
+KTS-1039,EXCLUDED,"Cancellation requested in notes: 'pls cancel my registration, can't make it'"
+KTS-1040,DEDUPLICATED,Duplicate submission superseded by KTS-1337 (2026-12-11 03:40)
+KTS-1046,ROOMMATE_UNMATCHED,Roommate request 'divya.pillai@brightlane.com' (Divya Pillai (KTS-1157)) was not mutual; housed solo per Rule 3
+KTS-1051,DEDUPLICATED,Duplicate submission superseded by KTS-1311 (2026-12-08 10:51)
+KTS-1054,DEDUPLICATED,Duplicate submission superseded by KTS-1321 (2026-12-09 13:28)
+KTS-1055,INFO,Mutual roommates Arnav Gupta (2027-02-04..2027-02-05) and Sneha Das (2027-02-05..2027-02-07) have non-overlapping stays; assigned to the same room sequentially
+KTS-1056,DEDUPLICATED,Duplicate submission superseded by KTS-1325 (2026-12-09 23:17)
+KTS-1058,ADJUSTED,Clamped stay 2027-02-01..2027-02-05 to contract window 2027-02-03..2027-02-05 (extra nights are attendee's own arrangement)
+KTS-1058,ROOMMATE_UNMATCHED,Roommate request 'Ayesha Reddy' (Ayesha Reddy (KTS-1154)) was not mutual; housed solo per Rule 3
+KTS-1063,DEDUPLICATED,Duplicate submission superseded by KTS-1336 (2026-12-11 02:57)
+KTS-1066,DEDUPLICATED,Duplicate submission superseded by KTS-1334 (2026-12-10 22:16)
+KTS-1069,EXCLUDED,No accommodation needed ('FALSE')
+KTS-1070,ROOMMATE_BLOCKED,Mutual roommate request with Rhea Bose (KTS-1010) cannot be honored because speakers require a private room at CB (Rule 4)
+KTS-1072,DEDUPLICATED,Duplicate submission superseded by KTS-1323 (2026-12-09 19:04)
+KTS-1073,ROOMMATE_UNMATCHED,Roommate request 'Rohan Sharma' did not match any active guest; housed solo
+KTS-1074,ADJUSTED,Clamped stay 2027-02-04..2027-02-08 to contract window 2027-02-04..2027-02-07 (extra nights are attendee's own arrangement)
+KTS-1074,ROOMMATE_UNMATCHED,Roommate request 'sgill78@codebuddy.com' (Samir Gill (KTS-1323)) was not mutual; housed solo per Rule 3
+KTS-1080,DEDUPLICATED,Duplicate submission superseded by KTS-1333 (2026-12-10 20:04)
+KTS-1087,EXCLUDED,No accommodation needed ('No - local')
+KTS-1101,ROOMMATE_UNMATCHED,Roommate request 'imran.ghosh@zerodha.com' (Imran Ghosh (KTS-1133)) was not mutual; housed solo per Rule 3
+KTS-1104,ADJUSTED,Clamped stay 2027-02-01..2027-02-07 to contract window 2027-02-03..2027-02-07 (extra nights are attendee's own arrangement)
+KTS-1110,EXCLUDED,No accommodation needed ('No - local')
+KTS-1111,EXCLUDED,"Test/dummy submission (Registration Test - IGNORE, ops@konkansummit.in)"
+KTS-1112,DEDUPLICATED,Duplicate submission superseded by KTS-1338 (2026-12-11 06:48)
+KTS-1114,DEDUPLICATED,Duplicate submission superseded by KTS-1312 (2026-12-08 14:32)
+KTS-1122,DEDUPLICATED,Duplicate submission superseded by KTS-1320 (2026-12-09 09:45)
+KTS-1124,ADJUSTED,Clamped stay 2027-02-05..2027-02-08 to contract window 2027-02-05..2027-02-07 (extra nights are attendee's own arrangement)
+KTS-1124,ROOMMATE_UNMATCHED,Roommate request 'Pranav Fernandes' (Pranav Fernandes (KTS-1183)) was not mutual; housed solo per Rule 3
+KTS-1126,DEDUPLICATED,Duplicate submission superseded by KTS-1310 (2026-12-08 07:14)
+KTS-1127,EXCLUDED,No accommodation needed ('no')
+KTS-1134,ROOMMATE_UNMATCHED,"Roommate request 'Rohan' (Rohan Patel (KTS-1036), Rohan Iyer (KTS-1241)) was not mutual; housed solo per Rule 3"
+KTS-1138,DEDUPLICATED,Duplicate submission superseded by KTS-1327 (2026-12-10 03:00)
+KTS-1142,DEDUPLICATED,Duplicate submission superseded by KTS-1318 (2026-12-09 06:07)
+KTS-1143,DEDUPLICATED,Duplicate submission superseded by KTS-1341 (2026-12-11 15:47)
+KTS-1146,EXCLUDED,Registration status is 'CANCELED'
+KTS-1150,INFO,Mutual roommates Arnav Gupta (2027-02-04..2027-02-05) and Sneha Das (2027-02-05..2027-02-07) have non-overlapping stays; assigned to the same room sequentially
+KTS-1158,ROOMMATE_UNMATCHED,Roommate request 'Yash Qureshi' (Yash Qureshi (KTS-1268)) was not mutual; housed solo per Rule 3
+KTS-1159,ADJUSTED,Clamped stay 2027-02-04..2027-02-08 to contract window 2027-02-04..2027-02-07 (extra nights are attendee's own arrangement)
+KTS-1160,EXCLUDED,Self-arranged accommodation indicated in notes ('Will mostly stay at my parents' place in Margao'); excluded from hotel block (ops: confirm no backup room needed)
+KTS-1169,EXCLUDED,No accommodation needed ('N')
+KTS-1171,DEDUPLICATED,Duplicate submission superseded by KTS-1317 (2026-12-09 03:56)
+KTS-1173,EXCLUDED,Registration status is 'Cancelled - refund issued'
+KTS-1174,CORRECTED,Swapped reversed check-in/check-out dates (2027-02-05 -> 2027-02-04 became 2027-02-04 -> 2027-02-05)
+KTS-1176,DEDUPLICATED,Duplicate submission superseded by KTS-1340 (2026-12-11 12:12)
+KTS-1179,ROOMMATE_UNMATCHED,Roommate request 'deepa.rao@zoho.com' (Deepa Rao (KTS-1068)) was not mutual; housed solo per Rule 3
+KTS-1188,EXCLUDED,Registration status is 'CANCELED'
+KTS-1190,ROOMMATE_UNMATCHED,Roommate request 'Rajesh Fernandes' did not match any active guest; housed solo
+KTS-1195,DEDUPLICATED,Duplicate submission superseded by KTS-1329 (2026-12-10 06:57)
+KTS-1196,DEDUPLICATED,Duplicate submission superseded by KTS-1313 (2026-12-08 15:38)
+KTS-1197,DEDUPLICATED,Duplicate submission superseded by KTS-1307 (2026-12-08 00:42)
+KTS-1204,CORRECTED,Swapped reversed check-in/check-out dates (2027-02-07 -> 2027-02-04 became 2027-02-04 -> 2027-02-07)
+KTS-1205,EXCLUDED,No accommodation needed ('no')
+KTS-1209,ROOMMATE_UNMATCHED,Roommate request 'Ritu Khan' (Ritu Khan (KTS-1253)) was not mutual; housed solo per Rule 3
+KTS-1210,DEDUPLICATED,Duplicate submission superseded by KTS-1339 (2026-12-11 10:44)
+KTS-1211,EXCLUDED,No accommodation needed ('N')
+KTS-1215,DEDUPLICATED,Duplicate submission superseded by KTS-1308 (2026-12-08 04:24)
+KTS-1216,DEDUPLICATED,Duplicate submission superseded by KTS-1335 (2026-12-10 23:53)
+KTS-1217,EXCLUDED,"No accommodation needed ('No, I live in Panjim')"
+KTS-1218,EXCLUDED,Registration status is 'Cancelled'
+KTS-1219,EXCLUDED,"Test/dummy submission (test test, qa+reg1@konkansummit.in)"
+KTS-1220,EXCLUDED,Registration status is 'CANCELED'
+KTS-1229,DEDUPLICATED,Duplicate submission superseded by KTS-1314 (2026-12-08 20:00)
+KTS-1232,EXCLUDED,Registration status is 'cancelled'
+KTS-1244,EXCLUDED,Registration status is 'cancelled'
+KTS-1249,EXCLUDED,No accommodation needed ('N')
+KTS-1255,EXCLUDED,No accommodation needed ('not needed')
+KTS-1261,EXCLUDED,No accommodation needed ('No')
+KTS-1264,CORRECTED,Swapped reversed check-in/check-out dates (2027-02-05 -> 2027-02-04 became 2027-02-04 -> 2027-02-05)
+KTS-1271,EXCLUDED,"No accommodation needed ('No, I live in Panjim')"
+KTS-1274,EXCLUDED,No accommodation needed ('No - local')
+KTS-1275,DEDUPLICATED,Duplicate submission superseded by KTS-1322 (2026-12-09 15:01)
+KTS-1277,DEDUPLICATED,Duplicate submission superseded by KTS-1309 (2026-12-08 05:00)
+KTS-1279,DEDUPLICATED,Duplicate submission superseded by KTS-1332 (2026-12-10 16:02)
+KTS-1280,EXCLUDED,Cancellation requested in notes: 'Cancel - manager didn't approve travel'
+KTS-1283,EXCLUDED,No accommodation needed ('not needed')
+KTS-1285,EXCLUDED,"Test/dummy submission (Test User, test@konkansummit.in)"
+KTS-1288,DEDUPLICATED,Duplicate submission superseded by KTS-1328 (2026-12-10 03:39)
+KTS-1290,DEDUPLICATED,Duplicate submission superseded by KTS-1306 (2026-12-07 22:39)
+KTS-1292,EXCLUDED,Registration status is 'CANCELED'
+KTS-1296,EXCLUDED,No accommodation needed ('not needed')
+KTS-1299,DEDUPLICATED,Duplicate submission superseded by KTS-1326 (2026-12-10 02:14)
+KTS-1302,EXCLUDED,No accommodation needed ('no')
+KTS-1303,ROOMMATE_UNMATCHED,Roommate request 'kbose96@outlook.com' (Kunal Bose (KTS-1123)) was not mutual; housed solo per Rule 3
+KTS-1304,EXCLUDED,Registration status is 'CANCELED'
+KTS-1305,EXCLUDED,Self-arranged accommodation indicated in notes ('Will mostly stay at my parents' place in Margao'); excluded from hotel block (ops: confirm no backup room needed)
+KTS-1309,EXCLUDED,No accommodation needed ('not needed')
+KTS-1314,EXCLUDED,"No accommodation needed ('No, I live in Panjim')"
+KTS-1322,INFO,Mutual roommates Vikram Singh (2027-02-06..2027-02-07) and Kiran Iyer (2027-02-04..2027-02-06) have non-overlapping stays; assigned to the same room sequentially
+KTS-1334,EXCLUDED,No accommodation needed ('N')
+KTS-1335,INFO,Mutual roommates Vikram Singh (2027-02-06..2027-02-07) and Kiran Iyer (2027-02-04..2027-02-06) have non-overlapping stays; assigned to the same room sequentially
